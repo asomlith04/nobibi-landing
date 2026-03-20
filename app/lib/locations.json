@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "Nobibi Chino Hills",
+    "city": "Chino Hills",
+    "address": "4200 Chino Hills Pkwy Suite 155, Chino Hills, CA 91709",
+    "hours": "12:00 PM - 10:00 PM",
+    "mapsUrl": "https://maps.google.com/?q=Nobibi+Chino+Hills",
+    "zip": "91709"
+  },
+  {
+    "id": 2,
+    "name": "Nobibi Irvine",
+    "city": "Irvine",
+    "address": "2222 Michelson Dr Suite 218, Irvine, CA 92612",
+    "hours": "12:00 PM - 10:00 PM",
+    "mapsUrl": "https://maps.google.com/?q=Nobibi+Irvine",
+    "zip": "92612"
+  },
+  {
+    "id": 3,
+    "name": "Nobibi Costa Mesa",
+    "city": "Costa Mesa",
+    "address": "1835 Newport Blvd Suite E120, Costa Mesa, CA 92627",
+    "hours": "12:00 PM - 10:00 PM",
+    "mapsUrl": "https://maps.google.com/?q=Nobibi+Costa+Mesa",
+    "zip": "92627"
+  },
+  {
+    "id": 4,
+    "name": "Nobibi Brea",
+    "city": "Brea",
+    "address": "1065 Brea Mall, Brea, CA 92821",
+    "hours": "11:00 AM - 9:00 PM",
+    "mapsUrl": "https://maps.google.com/?q=Nobibi+Brea",
+    "zip": "92821"
+  },
+  {
+    "id": 5,
+    "name": "Nobibi Fullerton",
+    "city": "Fullerton",
+    "address": "215 N Harbor Blvd Suite 3, Fullerton, CA 92832",
+    "hours": "12:00 PM - 10:00 PM",
+    "mapsUrl": "https://maps.google.com/?q=Nobibi+Fullerton",
+    "zip": "92832"
+  },
+  {
+    "id": 6,
+    "name": "Nobibi Claremont",
+    "city": "Claremont",
+    "address": "220 Yale Ave, Claremont, CA 91711",
+    "hours": "12:00 PM - 10:00 PM",
+    "mapsUrl": "https://maps.google.com/?q=Nobibi+Claremont",
+    "zip": "91711"
+  },
+  {
+    "id": 7,
+    "name": "Nobibi Pomona",
+    "city": "Pomona",
+    "address": "3560 W Temple Ave, Pomona, CA 91768",
+    "hours": "11:00 AM - 9:00 PM",
+    "mapsUrl": "https://maps.google.com/?q=Nobibi+Pomona",
+    "zip": "91768"
+  },
+  {
+    "id": 8,
+    "name": "Nobibi San Diego",
+    "city": "San Diego",
+    "address": "4620 Convoy St Suite 102, San Diego, CA 92111",
+    "hours": "12:00 PM - 10:00 PM",
+    "mapsUrl": "https://maps.google.com/?q=Nobibi+San+Diego+Convoy",
+    "zip": "92111"
+  },
+  {
+    "id": 9,
+    "name": "Nobibi Hayward",
+    "city": "Hayward",
+    "address": "22420 Foothill Blvd, Hayward, CA 94541",
+    "hours": "12:00 PM - 10:00 PM",
+    "mapsUrl": "https://maps.google.com/?q=Nobibi+Hayward",
+    "zip": "94541"
+  }
+]

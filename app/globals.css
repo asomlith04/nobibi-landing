@@ -1,0 +1,270 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* ── Color Palette ── */
+  --color-cream: #FFF8F0;
+  --color-blush: #FFE8E0;
+  --color-pink-soft: #FFD6CC;
+  --color-purple: #7B2D8E;
+  --color-plum: #4A1259;
+  --color-gold: #D4A853;
+  --color-champagne: #F5E6C8;
+  --color-charcoal: #1A1A2E;
+  --color-deep-purple: #2D1B3D;
+  --color-text-primary: #2D2D2D;
+  --color-text-muted: #6B6B6B;
+
+  /* ── Fonts ── */
+  --font-display: var(--font-bricolage);
+  --font-body: var(--font-dm-sans);
+
+  /* ── Spacing ── */
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-24: 96px;
+  --spacing-32: 128px;
+}
+
+/* ── CSS Custom Properties ── */
+:root {
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.12);
+  --glass-bg-hover: rgba(255, 255, 255, 0.20);
+  --glass-border: rgba(255, 255, 255, 0.25);
+  --glass-blur: 16px;
+  --glass-blur-nav: 20px;
+  --glass-radius: 20px;
+  --glass-radius-sm: 12px;
+  --glass-shadow: 0 8px 32px rgba(123, 45, 142, 0.10);
+  --glass-shadow-hover: 0 12px 40px rgba(123, 45, 142, 0.20);
+
+  /* Shadows */
+  --shadow-card: 0 4px 16px rgba(0,0,0,0.06);
+  --shadow-card-hover: 0 8px 32px rgba(123,45,142,0.15);
+  --shadow-hero-text: 0 2px 40px rgba(123,45,142,0.08);
+  --shadow-input: inset 0 2px 8px rgba(0,0,0,0.04);
+  --shadow-nav: 0 4px 24px rgba(0,0,0,0.08);
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(160deg, #FFF8F0 0%, #FFE8E0 50%, #FFD6CC 100%);
+  --gradient-purple-fade: linear-gradient(180deg, #7B2D8E 0%, #4A1259 100%);
+  --gradient-gold-shimmer: linear-gradient(90deg, #D4A853 0%, #F5E6C8 50%, #D4A853 100%);
+  --gradient-glass-overlay: linear-gradient(135deg, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0.05) 100%);
+}
+
+/* ── Base Styles ── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FFF8F0;
+  color: #2D2D2D;
+  font-family: var(--font-body), 'Helvetica Neue', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ── Typography ── */
+.font-display {
+  font-family: var(--font-display), 'Arial Black', sans-serif;
+}
+
+.font-body {
+  font-family: var(--font-body), 'Helvetica Neue', sans-serif;
+}
+
+.text-hero {
+  font-size: clamp(3rem, 8vw + 1rem, 7.5rem);
+  line-height: 0.95;
+  font-weight: 700;
+}
+
+.text-section {
+  font-size: clamp(2rem, 4vw + 0.5rem, 4rem);
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.text-product {
+  font-size: clamp(1.25rem, 1.5vw + 0.5rem, 1.75rem);
+  font-weight: 600;
+}
+
+.text-body {
+  font-size: clamp(1rem, 0.5vw + 0.75rem, 1.125rem);
+  line-height: 1.6;
+}
+
+.text-caption {
+  font-size: clamp(0.75rem, 0.3vw + 0.5rem, 0.875rem);
+  line-height: 1.4;
+}
+
+/* ── Glassmorphism ── */
+.glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--glass-radius);
+  box-shadow: var(--glass-shadow);
+}
+
+@supports (backdrop-filter: blur(1px)) {
+  .glass {
+    backdrop-filter: blur(var(--glass-blur));
+  }
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  .glass {
+    background: rgba(255, 255, 255, 0.85);
+  }
+}
+
+.glass-nav {
+  background: rgba(255, 248, 240, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: var(--shadow-nav);
+}
+
+@supports (backdrop-filter: blur(1px)) {
+  .glass-nav {
+    backdrop-filter: blur(var(--glass-blur-nav));
+  }
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  .glass-nav {
+    background: rgba(255, 248, 240, 0.95);
+  }
+}
+
+/* ── Keyframe Animations ── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(123, 45, 142, 0.15); }
+  50% { box-shadow: 0 0 20px 4px rgba(123, 45, 142, 0.25); }
+}
+
+@keyframes mask-wipe {
+  from { clip-path: inset(100% 0 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 30s ease infinite;
+}
+
+.animate-ticker {
+  animation: ticker-scroll 30s linear infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* ── Focus Styles ── */
+:focus-visible {
+  outline: 2px solid #7B2D8E;
+  outline-offset: 2px;
+}
+
+/* ── Skip Link ── */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  padding: 8px 16px;
+  background: #7B2D8E;
+  color: white;
+  border-radius: 0 0 8px 8px;
+  font-weight: 500;
+  transition: top 0.2s;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* ── Screen Reader Only ── */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ── Reduced Motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .animate-float,
+  .animate-gradient,
+  .animate-ticker,
+  .animate-pulse-glow {
+    animation: none;
+  }
+}
+
+/* ── Ticker hover pause (desktop) ── */
+@media (hover: hover) {
+  .ticker-container:hover .animate-ticker {
+    animation-play-state: paused;
+  }
+}
+
+/* ── Card Tilt ── */
+.card-tilt {
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              box-shadow 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: transform;
+}
+
+.card-tilt:hover {
+  transform: perspective(800px) rotateY(2deg) rotateX(-2deg) scale(1.02);
+  box-shadow: var(--glass-shadow-hover);
+}
+
+.card-tilt:hover .card-image {
+  transform: scale(1.05);
+}
+
+.card-image {
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
